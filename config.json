@@ -28,8 +28,8 @@
         "tcp://127.0.0.1:5565"
     ],
     "models": {
-        "fire": "./models/fire.pt",
-        "forklift": "./models/forklift_8s.pt"
+        "fire": "./models/fire.onnx",
+        "forklift": "./models/forklift_8s.onnx"
     },
     "gui": "tcp://127.0.0.1:5562",
     "psnr_threshold": 25
